@@ -154,8 +154,7 @@ h1 { max-width: 590px; margin-bottom: 20px; font-size: clamp(40px, 5vw, 62px); f
 .selection-list { display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; }
 .selection-list li { display: flex; align-items: baseline; gap: 13px; color: #e4ebf0; font-size: 12px; }
 .selection-list li span { color: #68bdd6; font-size: 10px; font-weight: 800; }
-.lead-form { color: var(--ink); background: #fff; border-radius: var(--radius); }
-.selection-form { padding: 27px 30px 22px; }
+.contact-redirect-card { padding: 27px 30px 22px; color: var(--ink); background: #fff; border-radius: var(--radius); }
 .form-header { display: flex; justify-content: space-between; gap: 15px; margin-bottom: 22px; }
 .form-header h3 { margin-bottom: 5px; font-size: 22px; }
 .form-header p { margin: 0; color: var(--muted); font-size: 11px; }
@@ -300,7 +299,7 @@ h1 { max-width: 590px; margin-bottom: 20px; font-size: clamp(40px, 5vw, 62px); f
 body.cookie-open { overflow: hidden; }
 html:has(body.cookie-open) { overflow: hidden; }
 body.cookie-open .mobile-action-bar { visibility: hidden; }
-body:has(.lead-form:focus-within) .mobile-action-bar { visibility: hidden; }
+body:has(.contact-redirect-card:focus-within) .mobile-action-bar { visibility: hidden; }
 
 @media (max-width: 1080px) {
   .wrap { width: min(var(--wrap), calc(100% - 48px)); }

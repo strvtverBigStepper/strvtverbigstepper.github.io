@@ -37,9 +37,9 @@
   <!--
   THESIS: This is a working procurement catalog for industrial refrigeration buyers. It refuses generic claims and unverified stock promises.
   OWN-WORLD: CompressorTrade's blue mark, graphite navy, paper white, signal orange, product photography, and specification-led type form one industrial catalog language.
-  STORY: Identify a series or known model, send a nameplate when uncertain, then request price and availability from one clear path.
+  STORY: Identify a series or known model, then continue to the official CompressorTrade contact page for price and availability.
   FIRST VIEWPORT: Compact white navigation above a deep-blue split stage. Russian headline and two actions sit left; a verified Copeland product photograph sits right. The primary price action is visible immediately.
-  FORM: One short lead form handles generic, series and model-specific requests. It validates consent and phone, preserves campaign tags, accepts an optional file, and waits for server confirmation.
+  CONTACT: Calls to action lead visitors to the official CompressorTrade contact page.
   FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
   -->
   <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -149,31 +149,19 @@
     <section class="selection-section" id="selection" aria-labelledby="selection-title">
       <div class="wrap selection-layout">
         <div class="selection-copy">
-          <p class="section-label">ПОМОЩЬ СПЕЦИАЛИСТА</p>
-          <h2 id="selection-title">Подберём компрессор по модели или шильдику</h2>
-          <p>Не знаете точное обозначение? Пришлите фото шильдика или технические требования. Уточним вариант, цену и наличие.</p>
+          <p class="section-label">ОФИЦИАЛЬНАЯ ФОРМА ОБРАТНОЙ СВЯЗИ</p>
+          <h2 id="selection-title">Оставьте запрос на сайте CompressorTrade</h2>
+          <p>Форма обратной связи и заказ звонка находятся на официальной странице контактов CompressorTrade. Перейдите туда, чтобы оставить свои контакты и вопрос по компрессору.</p>
           <ul class="selection-list">
-            <li><span>01</span> Укажите модель, если она известна</li>
-            <li><span>02</span> Оставьте телефон для ответа</li>
-            <li><span>03</span> При желании приложите фото шильдика</li>
-            <li><span>04</span> Если модели нет, укажите хладагент и рабочие параметры</li>
+            <li><span>01</span> Уточните стоимость и наличие</li>
+            <li><span>02</span> Задайте вопрос по модели или подбору</li>
+            <li><span>03</span> Закажите обратный звонок</li>
           </ul>
         </div>
-        <form class="lead-form selection-form" data-lead-form novalidate>
-          <input class="honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="form-header"><div><h3>Оставить заявку</h3><p id="lead-context">Оставьте телефон — модель и фото можно добавить по желанию.</p></div><span class="form-mark" aria-hidden="true">CT</span></div>
-          <div class="form-grid">
-            <input type="hidden" name="series" value="">
-            <label class="field"><span>Телефон <i>*</i></span><input name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required aria-describedby="phone-help phone-error"><small id="phone-help">Укажите номер для ответа специалиста</small><small id="phone-error" class="field-error" role="alert" hidden></small></label>
-            <label class="field"><span>Имя</span><input name="name" type="text" placeholder="Как к вам обращаться" maxlength="100" autocomplete="name"></label>
-            <label class="field field-wide"><span>Модель, если известна</span><input name="model" type="text" placeholder="Обозначение с шильдика" maxlength="100" autocomplete="off"></label>
-            <label class="field field-wide"><span>Технические данные или вопрос</span><textarea name="comment" rows="3" maxlength="1500" placeholder="Например: хладагент, температуры кипения и конденсации, холодопроизводительность" aria-describedby="comment-help"></textarea><small id="comment-help">Если модели нет, укажите хладагент и рабочие параметры. Количество и город доставки добавьте, если они уже известны.</small></label>
-            <label class="file-field field-wide" for="selection-file" aria-describedby="file-error"><span class="file-icon" aria-hidden="true"></span><span class="file-copy"><strong>Прикрепить фото шильдика или файл</strong><small id="selection-file-name">JPG, PNG, WebP, PDF, DOCX или XLSX до 1,5 МБ</small><small id="file-error" class="field-error" role="alert" hidden></small></span><input id="selection-file" name="attachment" type="file" accept="image/jpeg,image/png,image/webp,application/pdf,.doc,.docx,.xls,.xlsx"></label>
-          </div>
-          <label class="consent"><input type="checkbox" name="consent" required aria-describedby="consent-error"><span class="consent-copy">Даю отдельное согласие на обработку персональных данных для ответа на мой запрос.<span class="consent-links"><a href="/personal-data-consent" target="_blank" rel="noopener">Текст согласия</a><a href="/privacy-policy" target="_blank" rel="noopener">Политика обработки</a></span><small id="consent-error" class="field-error" role="alert" hidden></small></span></label>
-          <button class="button button-primary form-submit" type="submit">Оставить заявку <span aria-hidden="true">↗</span></button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="contact-redirect-card">
+          <div class="form-header"><div><h3>Форма обратной связи</h3><p>Откроется официальный сайт CompressorTrade</p></div><span class="form-mark" aria-hidden="true">CT</span></div>
+          <a class="button button-primary form-submit" href="https://compressortrade.ru/contacts.html" data-cta="Перейти к форме обратной связи на официальном сайте">Перейти к контактам <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
 
@@ -235,7 +223,7 @@
 
     <section class="final-cta" aria-labelledby="final-title">
       <div class="wrap final-layout">
-        <div class="final-copy"><p class="section-label">COPELAND ZR · ZP · ZB</p><h2 id="final-title">Нужен компрессор Copeland?</h2><p>Оставьте заявку — уточним стоимость, наличие и условия поставки по вашей модели.</p><a class="final-phone" href="tel:+74952205516" data-phone>+7 (495) 220-55-16 <span>Пн–Пт, 9:00–19:00</span></a><a class="button button-primary final-submit" href="#selection" data-cta="Оставить заявку в финальном блоке">Оставить заявку <span aria-hidden="true">↗</span></a></div>
+        <div class="final-copy"><p class="section-label">COPELAND ZR · ZP · ZB</p><h2 id="final-title">Нужен компрессор Copeland?</h2><p>Перейдите на официальный сайт, чтобы уточнить стоимость, наличие и условия поставки по вашей модели.</p><a class="final-phone" href="tel:+74952205516" data-phone>+7 (495) 220-55-16 <span>Пн–Пт, 9:00–19:00</span></a><a class="button button-primary final-submit" href="#selection" data-cta="Оставить заявку в финальном блоке">Перейти к форме обратной связи <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
   </main>
@@ -245,24 +233,24 @@
       <div class="footer-brand"><img src="/images/compressortrade-logo.png" alt="CompressorTrade" width="304" height="83"><p>Поставка компрессоров Copeland для промышленного холода.</p></div>
       <div class="footer-contact"><span class="footer-heading">СВЯЗАТЬСЯ</span><a class="footer-phone" href="tel:+74952205516" data-phone>+7 (495) 220-55-16</a><a href="mailto:zakaz@compressortrade.ru">zakaz@compressortrade.ru</a><span>Пн–Пт, 9:00–19:00</span></div>
       <div class="footer-contact"><span class="footer-heading">КОНТАКТНЫЙ АДРЕС</span><span>125412, Москва,<br>Коровинское шоссе, д. 35, стр. 1</span><a href="https://yandex.ru/maps/-/CPBbASLU" target="_blank" rel="noopener">Открыть карту ↗</a></div>
-      <div class="footer-links"><span class="footer-heading">НА СТРАНИЦЕ</span><a href="#series">Серии Copeland</a><a href="#models">Популярные модели</a><a href="#selection">Запрос на подбор</a><a href="/privacy-policy">Политика обработки данных</a><a href="/personal-data-consent">Согласие на обработку данных</a><a href="/cookie-policy">Политика cookie</a><a href="#cookie-settings" data-cookie-settings>Настройки cookie</a></div>
+      <div class="footer-links"><span class="footer-heading">НА СТРАНИЦЕ</span><a href="#series">Серии Copeland</a><a href="#models">Популярные модели</a><a href="#selection">Запрос на подбор</a><a href="/privacy-policy">Информация об обработке данных</a><a href="/cookie-policy">Настройки cookie и аналитика</a><a href="#cookie-settings" data-cookie-settings>Настройки cookie</a></div>
     </div>
     <div class="wrap footer-bottom"><span>ООО «Атмосфера Трейд» · ИНН 7734389224 · ОГРН 1167746774150</span><span>© <span id="current-year">2026</span> CompressorTrade</span><span>Актуальную цену и наличие подтвердит специалист.</span></div>
   </footer>
 
   <div class="mobile-action-bar" aria-label="Быстрые действия"><a class="mobile-call" href="tel:+74952205516" data-phone>Позвонить</a><a class="mobile-quote" href="#selection" data-cta="Запросить цену с мобильной панели">Запросить цену</a></div>
   <aside class="cookie-banner" id="cookie-banner" role="region" aria-label="Настройки cookie" hidden>
-    <div><strong>Настройки cookie</strong><p>Метрика включится только после вашего разрешения. <a href="/cookie-policy">Подробнее о cookie</a>.</p><small id="analytics-unavailable-banner" hidden>Аналитика временно отключена владельцем сайта.</small></div>
+    <div><strong>Настройки cookie</strong><p>Аналитика в этой версии страницы отключена. <a href="/cookie-policy">Подробнее о настройках</a>.</p><small id="analytics-unavailable-banner" hidden>Счётчик аналитики не подключён.</small></div>
     <div class="cookie-actions"><button type="button" class="cookie-button" id="cookie-reject">Только необходимые</button><button type="button" class="cookie-button cookie-primary" id="cookie-accept" hidden>Разрешить аналитику</button><button type="button" class="cookie-button" id="cookie-manage">Настроить</button></div>
   </aside>
   <div class="cookie-backdrop" id="cookie-backdrop" hidden></div>
   <section class="cookie-settings" id="cookie-settings" role="dialog" aria-modal="true" aria-labelledby="cookie-title" hidden>
     <button type="button" id="cookie-close" class="cookie-close" aria-label="Закрыть настройки">×</button>
     <h2 id="cookie-title">Настройки cookie</h2>
-    <p>Необходимое хранилище запоминает выбранные настройки cookie и не может быть отключено. Сторонняя аналитика выключена, пока вы её не разрешите. При отключении уже запущенной аналитики страница обновится, чтобы остановить счётчик. <a href="/cookie-policy">Подробнее о cookie и Метрике</a>.</p>
-    <p id="analytics-unavailable-settings" hidden>Сейчас владелец сайта отключил аналитику; она не будет загружена, даже если раньше вы разрешали её.</p>
-    <label class="cookie-option"><span><strong>Необходимые</strong><small>Сохранение выбора cookie</small></span><input type="checkbox" checked disabled aria-label="Необходимые cookie всегда включены"></label>
-    <label class="cookie-option"><span><strong>Аналитика</strong><small>Яндекс Метрика, без Webvisor и карты кликов</small></span><input type="checkbox" name="analytics" disabled></label>
+    <p>Яндекс Метрика не подключена в этой версии страницы. Сохранение выбора меняет только состояние настроек в браузере. <a href="/cookie-policy">Подробнее</a>.</p>
+    <p id="analytics-unavailable-settings" hidden>Счётчик аналитики не подключён.</p>
+    <label class="cookie-option"><span><strong>Необходимые</strong><small>Сохранение состояния настроек</small></span><input type="checkbox" checked disabled aria-label="Необходимые настройки всегда включены"></label>
+    <label class="cookie-option"><span><strong>Аналитика</strong><small>Сейчас не подключена</small></span><input type="checkbox" name="analytics" disabled></label>
     <button type="button" class="cookie-button cookie-primary" id="cookie-save">Сохранить выбор</button>
   </section>
 </body>
